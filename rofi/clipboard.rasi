@@ -1,0 +1,29 @@
+configuration {
+    show-icons: false;
+    font: "Inter 11";
+}
+
+window {
+    width: 400px;
+    height: 500px;
+    border: 2px;
+    border-radius: 12px;
+    border-color: #313244; /* Catppuccin Mocha Border */
+    background-color: #1e1e2e;
+}
+
+listview {
+    lines: 10;
+    scrollbar: false;
+}
+
+element {
+    padding: 8px;
+    border-radius: 8px;
+}
+
+element selected {
+    background-color: #89b4fa; /* Accent blue */
+    text-color: #11111b;
+}
+

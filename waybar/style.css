@@ -1,0 +1,102 @@
+@import 'one-dark.css';
+
+* {
+    border-radius: 0px;
+    border: none;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 1rem;
+    min-height: 0;
+    font-weight: bold;
+    padding: 0;
+    margin: 0;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+tooltip {
+    background: @bg0;
+    border: 1px solid @bg3;
+    border-radius: 12px;
+}
+
+tooltip label {
+    color: @fg;
+    padding: 6px;
+}
+
+#workspaces {
+    background-color: @bg0;
+    padding: 5px 3px;
+    margin: 0 0 0 12px;
+    border-radius: 8px;
+    border: 1px solid @white;
+    color: @white;
+}
+
+#workspaces button {
+    padding: 0px 6px;
+    margin: 0px 3px;
+    border-radius: 8px;
+    color: transparent;
+    background-color: @bg1;
+    transition: all 0.3s ease-in-out;
+}
+
+#workspaces button.active {
+    background-color: transparent;
+    color: @white;
+    min-width: 25px;
+    transition: all 0.3s ease-in-out;
+    font-size: 13px;
+    border: 1px solid @white
+}
+
+#workspaces button:hover {
+    background-color: transparent;
+    color: @white;
+    border-radius: 16px;
+    min-width: 50px;
+    background-size: 400% 400%;
+}
+
+#workspaces button.urgent {
+    background-color: @red;
+    color: @bg0;
+    border-radius: 16pc;
+    min-width: 50px;
+    background-size: 400% 400%;
+    transition: all 0.3s ease-in-out;
+}
+
+#clock,
+#pulseaudio,
+#network,
+#bluetooth,
+#battery,
+#window {
+    background-color: @bg0;
+    padding: 5px 5px 5px 5px;
+    margin: 0 0 0 12px;
+    border-radius: 8px;
+    border: 1px solid @white;
+    color: @white
+
+}
+
+#window {
+    font-weight: bold;
+    color: @white;
+} 
+
+window#waybar.empty #window {
+    background-color: transparent;
+    border: none
+}
+
+
+#bluetooth {
+    margin: 0 12px 0 12px;
+}
+
